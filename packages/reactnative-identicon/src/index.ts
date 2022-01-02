@@ -5,7 +5,6 @@ import './detectPackage';
 
 import Identicon from './Identicon';
 
-export * from './icons';
-export { packageInfo } from './packageInfo';
+export * from './bundle';
 
 export default Identicon;
